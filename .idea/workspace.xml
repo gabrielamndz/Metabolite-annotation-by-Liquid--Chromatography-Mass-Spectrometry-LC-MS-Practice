@@ -1,0 +1,343 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="919484d4-017a-4dab-980c-ac6b7a2a4bc6" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Enum" />
+        <option value="JUnit3 Test Class" />
+        <option value="drools.rule" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6
+}</component>
+  <component name="ProjectId" id="2clobBxR3u5r7RDAjfcn1zPJcgp" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.ExecutableMain.executor": "Run",
+    "Application.Main.executor": "Run",
+    "JUnit.AdductDetectionTest.shouldDetectAdductBasedOnMzDifference.executor": "Run",
+    "JUnit.All in template (1).executor": "Run",
+    "JUnit.All in template (2).executor": "Run",
+    "JUnit.All in template (3).executor": "Run",
+    "JUnit.All in template (4).executor": "Run",
+    "JUnit.All in template (5).executor": "Run",
+    "JUnit.All in template.executor": "Run",
+    "JUnit.OperationUnitTest.executor": "Run",
+    "JUnit.OperationUnitTest.testAuthorizedOperations.executor": "Run",
+    "JUnit.OperationUnitTestWithSetUp.executor": "Run",
+    "JUnit.Stage1DeconvolutionOfSignalsTest.executor": "Run",
+    "JUnit.Stage1FeatureGeneratorTest.executor": "Run",
+    "JUnit.Stage1FeatureGeneratorTest.shouldHandleEmptyPeakListSafely.executor": "Run",
+    "JUnit.Stage1FeatureGeneratorTest.shouldSeparatePeaksOutsideRtTolerance.executor": "Run",
+    "JUnit.Stage2NeutralMassCalculatorTest.executor": "Run",
+    "JUnit.Stage2NeutralMassCalculatorTest.shouldCalculateNeutralMassAssumingMPlusH.executor": "Run",
+    "JUnit.Stage2NeutralMassCalculatorTest.shouldHandleEmptyFeatureListSafely.executor": "Run",
+    "JUnit.Stage2NeutralMassCalculatorTest.shouldIgnoreFeaturesWithoutPeaks.executor": "Run",
+    "Maven.template [clean].executor": "Run",
+    "Maven.template [compile].executor": "Run",
+    "Maven.template [install].executor": "Run",
+    "Maven.template [org.apache.maven.plugins:maven-compiler-plugin:3.14.0:compile].executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrary": "JUnit3",
+    "com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrarySuperClass.JUnit3": "junit.framework.TestCase",
+    "full.screen.before.presentation.mode": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/Users/gabrielamendez/DecisionSupportSystems/PracticaGabrielaMendez",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.0",
+    "settings.editor.selected.configurable": "preferences.pluginManager",
+    "vue.rearranger.settings.migration": "true"
+  },
+  "keyToStringList": {
+    "com.intellij.ide.scratch.ScratchImplUtil$2/New Scratch File": [
+      "PLAIN_TEXT"
+    ]
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/src/main/resources" />
+    </key>
+    <key name="CreateTestDialog.Recents.Supers">
+      <recent name="junit.framework.TestCase" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/src/main/resources/lipid/service" />
+    </key>
+    <key name="MoveClassesOrPackagesDialog.RECENTS_KEY">
+      <recent name="lipid" />
+    </key>
+    <key name="CreateTestDialog.RecentsKey">
+      <recent name="atm" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Application.ExecutableMain">
+    <configuration name="ExecutableMain" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="main.ExecutableMain" />
+      <module name="template" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="main.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ExecutableMain" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="main.ExecutableMain" />
+      <module name="template" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="main.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Stage1DeconvolutionOfSignalsTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="template" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="service.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="service" />
+      <option name="MAIN_CLASS_NAME" value="service.Stage1DeconvolutionOfSignalsTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Stage1DeconvolutionOfSignalsTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="template" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="service.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="service" />
+      <option name="MAIN_CLASS_NAME" value="service.Stage1DeconvolutionOfSignalsTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Stage2NeutralMassCalculatorTest.shouldCalculateNeutralMassAssumingMPlusH" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="template" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="service.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="service" />
+      <option name="MAIN_CLASS_NAME" value="service.Stage2NeutralMassCalculatorTest" />
+      <option name="METHOD_NAME" value="shouldCalculateNeutralMassAssumingMPlusH" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Stage2NeutralMassCalculatorTest.shouldCalculateNeutralMassAssumingMPlusH" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="template" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="service.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="service" />
+      <option name="MAIN_CLASS_NAME" value="service.Stage2NeutralMassCalculatorTest" />
+      <option name="METHOD_NAME" value="shouldCalculateNeutralMassAssumingMPlusH" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Stage2NeutralMassCalculatorTest.shouldHandleEmptyFeatureListSafely" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="template" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="service.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="service" />
+      <option name="MAIN_CLASS_NAME" value="service.Stage2NeutralMassCalculatorTest" />
+      <option name="METHOD_NAME" value="shouldHandleEmptyFeatureListSafely" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Stage2NeutralMassCalculatorTest.shouldHandleEmptyFeatureListSafely" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="template" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="service.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="service" />
+      <option name="MAIN_CLASS_NAME" value="service.Stage2NeutralMassCalculatorTest" />
+      <option name="METHOD_NAME" value="shouldHandleEmptyFeatureListSafely" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Stage2NeutralMassCalculatorTest.shouldIgnoreFeaturesWithoutPeaks" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="template" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="service.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="service" />
+      <option name="MAIN_CLASS_NAME" value="service.Stage2NeutralMassCalculatorTest" />
+      <option name="METHOD_NAME" value="shouldIgnoreFeaturesWithoutPeaks" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Stage2NeutralMassCalculatorTest.shouldIgnoreFeaturesWithoutPeaks" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="template" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="service.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="service" />
+      <option name="MAIN_CLASS_NAME" value="service.Stage2NeutralMassCalculatorTest" />
+      <option name="METHOD_NAME" value="shouldIgnoreFeaturesWithoutPeaks" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.ExecutableMain" />
+        <item itemvalue="JUnit.Stage1DeconvolutionOfSignalsTest" />
+        <item itemvalue="JUnit.Stage2NeutralMassCalculatorTest.shouldCalculateNeutralMassAssumingMPlusH" />
+        <item itemvalue="JUnit.Stage2NeutralMassCalculatorTest.shouldHandleEmptyFeatureListSafely" />
+        <item itemvalue="JUnit.Stage2NeutralMassCalculatorTest.shouldIgnoreFeaturesWithoutPeaks" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-2fc7cc6b9a17-intellij.indexing.shared.core-IU-253.30387.90" />
+        <option value="bundled-js-predefined-d6986cc7102b-9b0f141eb926-JavaScript-IU-253.30387.90" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="919484d4-017a-4dab-980c-ac6b7a2a4bc6" name="Changes" comment="" />
+      <created>1708695595440</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1708695595440</updated>
+      <workItem from="1708695597376" duration="5519000" />
+      <workItem from="1709019719587" duration="2216000" />
+      <workItem from="1709196277282" duration="440000" />
+      <workItem from="1709196791750" duration="596000" />
+      <workItem from="1709566602477" duration="4009000" />
+      <workItem from="1709624158216" duration="599000" />
+      <workItem from="1709628217443" duration="1274000" />
+      <workItem from="1709651001958" duration="45000" />
+      <workItem from="1709651059712" duration="1674000" />
+      <workItem from="1709800154732" duration="2784000" />
+      <workItem from="1710232869418" duration="1226000" />
+      <workItem from="1710837919402" duration="598000" />
+      <workItem from="1711049303078" duration="248000" />
+      <workItem from="1711141111535" duration="105000" />
+      <workItem from="1711141228411" duration="853000" />
+      <workItem from="1711142211025" duration="11000" />
+      <workItem from="1741347880217" duration="6664000" />
+      <workItem from="1741598354434" duration="1456000" />
+      <workItem from="1741599828664" duration="6262000" />
+      <workItem from="1741692882290" duration="2220000" />
+      <workItem from="1741882453865" duration="1660000" />
+      <workItem from="1741955533456" duration="996000" />
+      <workItem from="1742204612472" duration="1256000" />
+      <workItem from="1742889537657" duration="645000" />
+      <workItem from="1745485354680" duration="1215000" />
+      <workItem from="1745521364249" duration="338000" />
+      <workItem from="1745572860677" duration="5273000" />
+      <workItem from="1745580355925" duration="2825000" />
+      <workItem from="1745829821432" duration="7310000" />
+      <workItem from="1746399503226" duration="599000" />
+      <workItem from="1746400891244" duration="3328000" />
+      <workItem from="1773307733465" duration="1873000" />
+      <workItem from="1775721995901" duration="4001000" />
+      <workItem from="1776844056255" duration="2132000" />
+      <workItem from="1776867788646" duration="10885000" />
+      <workItem from="1777294830874" duration="7758000" />
+      <workItem from="1777365742953" duration="196000" />
+      <workItem from="1777366066030" duration="16683000" />
+      <workItem from="1777542949868" duration="1687000" />
+      <workItem from="1777652202534" duration="3488000" />
+      <workItem from="1777656098103" duration="1181000" />
+      <workItem from="1777975401222" duration="1474000" />
+      <workItem from="1777980628314" duration="609000" />
+      <workItem from="1778140240657" duration="4771000" />
+      <workItem from="1778487719986" duration="11317000" />
+      <workItem from="1778575727021" duration="85000" />
+      <workItem from="1778575819734" duration="4950000" />
+      <workItem from="1778585001529" duration="4250000" />
+      <workItem from="1779036554915" duration="3149000" />
+      <workItem from="1779039838520" duration="15132000" />
+      <workItem from="1779120512427" duration="6624000" />
+      <workItem from="1779128122552" duration="931000" />
+      <workItem from="1779129903739" duration="301000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
